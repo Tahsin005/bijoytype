@@ -3,7 +3,7 @@ import { Keycap } from './Keycap.jsx';
 
 export function Keyboard({ layer, pressedKeys, targetCode, modifierCodes = [], onKeyClick }) {
   return (
-    <div className="w-full glass-panel p-2.5 md:p-4 rounded-2xl md:rounded-3xl shadow-2xl flex flex-col gap-1 md:gap-1.5 transition-all">
+    <div className="w-full surface-panel p-2.5 md:p-3.5 rounded-2xl flex flex-col gap-1.5">
       {KEYBOARD_ROWS.map((row) => (
         <div key={row.id} className="flex gap-1 md:gap-1.5 w-full">
           {row.keys.map((k) => (

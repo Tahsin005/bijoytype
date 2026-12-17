@@ -1,5 +1,12 @@
 // practice examples shown below the keyboard.
 // keys for each item are generated automatically from the layout data.
+export const REFERENCE_TABS = [
+  { id: 'kar', label: 'কার', sub: 'ি ে ো' },
+  { id: 'vowels', label: 'স্বরবর্ণ', sub: 'অ আ ই' },
+  { id: 'juktakkhor', label: 'যুক্তাক্ষর', sub: 'ক্ষ জ্ঞ ত্র' },
+  { id: 'signs', label: 'চিহ্ন ও যতিচিহ্ন', sub: '। ? ৳' },
+];
+
 export const EXAMPLE_GROUPS = [
   {
     id: 'words',
